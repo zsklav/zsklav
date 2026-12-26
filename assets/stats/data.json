@@ -1,7 +1,7 @@
 {
   "username": "zsklav",
-  "updatedAt": "2026-12-25T06:17:47.878Z",
-  "updatedLabel": "25 Dec 2026",
+  "updatedAt": "2026-12-26T06:05:12.664Z",
+  "updatedLabel": "26 Dec 2026",
   "prsOpened": 158,
   "prsMerged": 121,
   "issuesOpened": 50,
@@ -10,10 +10,10 @@
   "followers": 15,
   "originalReposAnalyzed": 31,
   "languageBytes": {
+    "Python": 1269193,
     "JavaScript": 89856,
     "CSS": 71433,
     "HTML": 37061,
-    "Python": 1268527,
     "Astro": 12848,
     "TypeScript": 1442658,
     "Dockerfile": 3140,
